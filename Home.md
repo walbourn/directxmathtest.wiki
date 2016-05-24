@@ -16,11 +16,11 @@ All configs use ``/fp:fast``.
 
 All Release configs use ``/Ox``.
 
-* Debug/Release: x86 builds with /arch:SSE2 which is the default for x64
-* NI Debug/NI Release: Same as Debug/Release but with ``_XM_NO_INTRINSICS_`` set
-* x87 Debug/X87 Release: Same as NI Debug/NI Release with ``/arch:IA32`` set. Ignore the x64 platform for this config
-* AVX Debug/AVX Release: Same as Debug/Release but with ``/arch:AVX``
-* AVX2 Debug/AVX2 Release: Same as Debug/Release but with ``/arch:AVX2``
+* **Debug/Release**: x86 builds with /arch:SSE2 which is the default for x64
+* **NI Debug/NI Release**: Same as Debug/Release but with ``_XM_NO_INTRINSICS_`` set
+* **x87 Debug/X87 Release**: Same as NI Debug/NI Release with ``/arch:IA32`` set. Ignore the x64 platform for this config
+* **AVX Debug/AVX Release**: Same as Debug/Release but with ``/arch:AVX``
+* **AVX2 Debug/AVX2 Release**: Same as Debug/Release but with ``/arch:AVX2``
 
 #ext
 Testers for the Instruction Set extensions for guarded codepaths
