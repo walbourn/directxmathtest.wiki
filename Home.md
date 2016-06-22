@@ -18,9 +18,11 @@ All Release configs use ``/Ox``.
 
 * **Debug/Release**: x86 builds with ``/arch:SSE2`` which is the default for x64
 * **NI Debug/NI Release**: Same as Debug/Release but with ``_XM_NO_INTRINSICS_`` set
-* **x87 Debug/X87 Release**: Same as NI Debug/NI Release with ``/arch:IA32`` set. Ignore the x64 platform for this config
-* **AVX Debug/AVX Release**: Same as Debug/Release but with ``/arch:AVX``
-* **AVX2 Debug/AVX2 Release**: Same as Debug/Release but with ``/arch:AVX2``
+* **x87 Debug/X87 Release**: Same as NI Debug/NI Release with ``/arch:IA32`` set. Note there is for the x86 platform only.
+* **SSE3 Debug/SSE3 Release**: Same as Debug/Release but with SSE3 optimizations.
+* **SSE4 Debug/SSE4 Release**: Same as Debug/Release but with SSE4.1 optimizations.
+* **AVX Debug/AVX Release**: Same as Debug/Release but with ``/arch:AVX`` which includes SSE3, SSE4.1, and AVX optimizations.
+* **AVX2 Debug/AVX2 Release**: Same as Debug/Release but with ``/arch:AVX2`` which includes SSE3, SSE4.1, AVX, and F16C optimizations.
 
 #ext
 Testers for the Instruction Set extensions for guarded codepaths
