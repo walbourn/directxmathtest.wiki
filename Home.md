@@ -6,6 +6,7 @@ This is a repository for the test suite for DirectXMath on [GitHub](https://gith
 * `git clone https://github.com/Microsoft/DirectXMath.git`
 * `cd DirectXMath`
 * `git clone https://github.com/walbourn/directxmathtest.git Tests`
+* `git clone https://github.com/Microsoft/DirectXMath.wiki.git wiki`
 
 # math3
 This is the main DirectXMath test suite which is a console application.
