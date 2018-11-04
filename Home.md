@@ -25,11 +25,11 @@ All Release configs use ``/Ox``.
 * **AVX Debug/AVX Release**: Same as Debug/Release but with ``/arch:AVX`` which includes SSE3, SSE4.1, and AVX optimizations.
 * **AVX2 Debug/AVX2 Release**: Same as Debug/Release but with ``/arch:AVX2`` which includes SSE3, SSE4.1, AVX, and F16C optimizations.
 
-#ext
+# ext
 Testers for the Instruction Set extensions for guarded codepaths
 
-#shmath
+# shmath
 Tester for Spherical Harmonics helpers
 
-#xdsp
+# xdsp
 Tester for XDSP Digital Signal Processing helper
