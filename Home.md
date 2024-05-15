@@ -2,11 +2,26 @@ This is a repository for the test suite for DirectXMath on [GitHub](https://gith
 
 # Setup
 
-* `cd mypath`
-* `git clone https://github.com/Microsoft/DirectXMath.git`
-* `cd DirectXMath`
-* `git clone https://github.com/walbourn/directxmathtest.git Tests`
-* `git clone https://github.com/Microsoft/DirectXMath.wiki.git wiki`
+* Install git
+* Install CMake, Ninja, and MSVC or clang/LLVM for Windows
+
+```
+git clone https://github.com/Microsoft/DirectXMath.git
+cd DirectXMath
+git clone https://github.com/walbourn/directxmathtest.git Tests
+git clone https://github.com/Microsoft/DirectXMath.wiki.git wiki
+```
+
+# Running tests
+
+CTest is supported
+
+```
+cd DirectXMath
+cmake --preset=x64-Debug
+cmake build out\build\x64-Debug
+ctest --preset=x64-Debug
+```
 
 # math3
 This is the main DirectXMath test suite which is a console application.
